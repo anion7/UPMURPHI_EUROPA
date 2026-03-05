@@ -1,0 +1,1 @@
+/usr/bin/g++ -O3 -DNDEBUG CMakeFiles/test_plan_parser.dir/tests/test_plan_parser.cc.o -o test_plan_parser  libupm_europa_lib.a 

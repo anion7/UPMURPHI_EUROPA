@@ -1,0 +1,1 @@
+/usr/bin/g++ -O3 -DNDEBUG CMakeFiles/test_integration.dir/tests/test_integration.cc.o -o test_integration  libupm_europa_lib.a 

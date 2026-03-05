@@ -1,0 +1,1 @@
+/usr/bin/g++ -O3 -DNDEBUG CMakeFiles/upm_europa.dir/src/main.cc.o -o upm_europa  libupm_europa_lib.a 

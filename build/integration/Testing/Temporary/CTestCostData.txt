@@ -1,0 +1,4 @@
+PlanParserTest 4 0.000494027
+TemporalSolverTest 2 0.000923203
+IntegrationTest 1 0.00316003
+---

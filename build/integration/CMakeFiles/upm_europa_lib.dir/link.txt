@@ -1,0 +1,2 @@
+/usr/bin/ar qc libupm_europa_lib.a CMakeFiles/upm_europa_lib.dir/src/PlanParser.cc.o CMakeFiles/upm_europa_lib.dir/src/PDDLDomainParser.cc.o CMakeFiles/upm_europa_lib.dir/src/EuropaPlanDatabase.cc.o CMakeFiles/upm_europa_lib.dir/src/EuropaPlanBuilder.cc.o CMakeFiles/upm_europa_lib.dir/src/UPMEuropaIntegration.cc.o
+/usr/bin/ranlib libupm_europa_lib.a
